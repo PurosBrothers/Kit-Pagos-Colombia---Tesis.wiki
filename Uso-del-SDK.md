@@ -3,8 +3,10 @@
 **Kit Pagos Colombia** es un SDK unificado en TypeScript para integrar pasarelas de pago colombianas. Está construido con arquitectura hexagonal: el dominio no conoce HTTP ni pasarelas, y cada pasarela es un adaptador. Para el comercio, cambiar de pasarela es cambiar `gateway` y sus credenciales, y el código del cobro, de la consulta y del webhook queda igual.
 
 ```bash
-npm install kit-pagos-colombia
+npm install kit-pagos-colombia@0.7.0-rc.2
 ```
+
+La superficie que describe esta página corresponde a la 0.7.0-rc.2. La etiqueta `latest` del registro apunta a la 0.6.0, así que instalar sin versión deja una API anterior. Los detalles de versiones están en [Instalación y Despliegue](Instalacion-y-Despliegue).
 
 ---
 

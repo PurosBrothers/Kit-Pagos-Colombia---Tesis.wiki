@@ -26,6 +26,12 @@ sequenceDiagram
 
 El número viaja solo entre el navegador del pagador y los servidores de la pasarela. El backend recibe un token opaco.
 
+El módulo se instala con el mismo paquete; no hay un paquete aparte para el navegador:
+
+```bash
+npm install kit-pagos-colombia@0.7.0-rc.2
+```
+
 ```typescript
 import { KitPagosBrowser, Gateway } from "kit-pagos-colombia/browser";
 

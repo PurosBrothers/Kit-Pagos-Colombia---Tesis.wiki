@@ -47,8 +47,10 @@ Deje esa terminal abierta: todo lo que sigue habla con ese servidor.
 ```bash
 mkdir mi-primer-pago && cd mi-primer-pago
 npm init -y
-npm install kit-pagos-colombia ts-node typescript
+npm install kit-pagos-colombia@0.7.0-rc.2 ts-node typescript
 ```
+
+La versión se fija a propósito: la última estable publicada es la 0.6.0, pero los ejemplos de esta página usan la superficie de la 0.7.0-rc.2, que es la que el repositorio prueba. Con `npm install kit-pagos-colombia` se instala la 0.6.0.
 
 ---
 

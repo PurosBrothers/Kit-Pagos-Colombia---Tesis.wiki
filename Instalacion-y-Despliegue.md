@@ -1,6 +1,6 @@
 # Instalación y Despliegue
 
-Esta página explica cómo levantar el proyecto completo en una máquina local, cómo se despliega la API de Simulación en la nube y cómo se verifica el servicio con la colección de Postman. Es el punto de partida operativo: no explica arquitectura ni lógica de negocio.
+Esta página cubre dos caminos distintos: **usar el SDK publicado en npm** desde una aplicación propia, y **levantar el repositorio completo** en una máquina local. Después explica cómo se despliega la API de Simulación en la nube y cómo se verifica el servicio con la colección de Postman. Es el punto de partida operativo: no explica arquitectura ni lógica de negocio.
 
 ---
 
@@ -19,7 +19,40 @@ Cada paquete de código tiene su propio `package.json` y su propio `node_modules
 
 ---
 
-## 2. Puesta en marcha en cuatro pasos
+## 2. Instalación como dependencia de npm
+
+El SDK está publicado en el registro público de npm como **`kit-pagos-colombia`**. Un proyecto que solo consume el SDK no necesita clonar el repositorio:
+
+```bash
+npm install kit-pagos-colombia
+```
+
+Ese comando instala la etiqueta `latest`, que hoy es la **0.6.0**, publicada el 19 de octubre de 2026. La versión con la que se ejecutaron las pruebas y el experimento de la tesis es la **0.7.0-rc.2**, publicada bajo la etiqueta `next`:
+
+```bash
+npm install kit-pagos-colombia@next          # resuelve a 0.7.0-rc.2
+npm install kit-pagos-colombia@0.7.0-rc.2    # versión exacta que usa el repositorio
+```
+
+- **Requisitos:** Node.js 20.19 o superior, que es lo que declara el campo `engines` del paquete publicado. Los tipos viajan dentro del paquete, así que no hace falta instalar `@types/kit-pagos-colombia`.
+- **Dependencia de ejecución única:** `big.js`. El resto de dependencias son de desarrollo y no llegan al consumidor.
+- **Módulo de navegador incluido:** la tokenización se importa como subruta, `kit-pagos-colombia/browser`; no es un paquete aparte ni requiere una instalación adicional.
+- **Sin compilación en el consumidor:** el paquete publica `dist/` ya compilado y no ejecuta scripts de postinstalación.
+
+Para confirmar qué quedó instalado:
+
+```bash
+node -p "require('kit-pagos-colombia/package.json').version"
+npm ls kit-pagos-colombia
+```
+
+La página [Uso del SDK](Uso-del-SDK) parte de este punto, y el [Inicio Rápido](Inicio-Rapido) lo aplica en su paso 3, cuando crea un proyecto aparte que consume el paquete. El resto de esta página describe la puesta en marcha del repositorio completo, que sí exige clonarlo y compilar el SDK.
+
+**Sobre las versiones.** Al ser una versión anterior a 1.0, el número de versión no garantiza compatibilidad: una versión menor puede cambiar la superficie pública. Si necesita reproducibilidad, fije la versión exacta, como hace el experimento con `0.7.0-rc.2`. El propio repositorio comprueba el paquete publicado con `npm run check:published`, que lo instala en un directorio temporal y compila un programa contra él.
+
+---
+
+## 3. Puesta en marcha del repositorio en cuatro pasos
 
 El orden importa: el paquete de ejemplos consume el SDK desde `dist/`, así que si el SDK no está compilado, los ejemplos no arrancan.
 
@@ -52,7 +85,7 @@ curl http://localhost:3000/health
 
 ---
 
-## 3. Scripts disponibles
+## 4. Scripts disponibles
 
 ### Tabla 3: Comandos del SDK
 
@@ -95,7 +128,7 @@ curl http://localhost:3000/health
 
 ---
 
-## 4. Cómo verificar un cambio antes del pull request
+## 5. Cómo verificar un cambio antes del pull request
 
 ```bash
 cd sdk && npx jest && npm run lint && npm run metrics && npm run build && npm run check:readme
@@ -115,7 +148,7 @@ Si el cambio toca un adaptador, además hay que correr el ejemplo correspondient
 
 ---
 
-## 5. Variables de entorno
+## 6. Variables de entorno
 
 En la raíz hay un `.env.example` que se copia a `.env`, el cual está en `.gitignore`. Tiene tres secciones: credenciales de los paneles, llaves de sandbox de cada pasarela y variables de la API de Simulación.
 
@@ -138,7 +171,7 @@ Si el `.env` no tiene llaves de una pasarela, sus pruebas de contrato se saltan 
 
 ---
 
-## 6. Despliegue en Render
+## 7. Despliegue en Render
 
 El despliegue está formalizado como Infraestructura como Código mediante el Blueprint `render.yaml` en la raíz del repositorio. No existe `Dockerfile` ni `docker-compose`: el servicio corre como web service nativo de Node.
 
@@ -186,7 +219,7 @@ flowchart TD
 | Región | Oregon |
 | Plan | Free |
 
-### 6.1. Gestión de secretos
+### 7.1. Gestión de secretos
 
 - Todos los archivos `.env` locales están ignorados en `.gitignore`.
 - En `render.yaml`, las credenciales sensibles están marcadas con `sync: false`.
@@ -196,7 +229,7 @@ flowchart TD
 
 Desde el 11 de noviembre de 2026, Render tiene `API_AUTH_TOKEN` en el Secret File, y `/v1/api` y el trigger de webhooks exigen `Authorization: Bearer <token>`. Permanecen abiertos `/health`, la documentación de `/docs` y `/v1/sim`, salvo el trigger.
 
-### 6.2. Terminación TLS y URLs públicas
+### 7.2. Terminación TLS y URLs públicas
 
 Render termina el cifrado TLS en el borde y reenvía la petición al contenedor en `http://`. Para que las URLs generadas por el simulador no salgan con el protocolo interno, `SIMULATOR_PUBLIC_ORIGIN` fija el prefijo canónico. Al arrancar, `parsePublicOrigin()` valida que sea una URL HTTP/HTTPS válida, sin credenciales incrustadas y sin ruta.
 
@@ -215,7 +248,7 @@ flowchart LR
 
 ---
 
-## 7. Colección de Postman
+## 8. Colección de Postman
 
 La colección vive en `simulator-api/postman/` y cubre la totalidad de los endpoints expuestos por la API de Simulación.
 
@@ -248,7 +281,7 @@ La corrida más reciente contra Render, del 11 de noviembre de 2026, dio 40 de 4
 
 ---
 
-## 8. Solución de problemas
+## 9. Solución de problemas
 
 - **La primera petición tarda entre 30 y 50 segundos.** El plan gratuito de Render duerme la instancia tras 15 minutos de inactividad. Espere el arranque en frío; luego las respuestas rondan 180–250 ms.
 - **Los ejemplos fallan con `CONNECTION_FAILED`.** La API de Simulación no está corriendo. Ejecute `cd simulator-api && npm run dev`.
