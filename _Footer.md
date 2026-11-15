@@ -1,0 +1,1 @@
+[Inicio](Home) | [Índice de Artefactos y Figuras](Indice-de-Artefactos-y-Figuras) | [https://github.com/PurosBrothers/Kit-Pagos-Colombia---Tesis](https://github.com/PurosBrothers/Kit-Pagos-Colombia---Tesis)
