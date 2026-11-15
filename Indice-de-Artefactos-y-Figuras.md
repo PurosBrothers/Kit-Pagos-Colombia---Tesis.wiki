@@ -1,14 +1,14 @@
 # Índice de Artefactos y Figuras
 
-Este índice reúne todas las tablas, los diagramas y los artefactos numerados del wiki, en el orden en que aparecen en el recorrido de lectura. Cada entrada enlaza directamente al elemento.
+Este índice reúne todas las tablas y los diagramas numerados del wiki, en el orden en que aparecen en el recorrido de lectura. Cada entrada enlaza directamente al elemento.
 
-La numeración es global y secuencial: una tabla conserva su número aunque se lea fuera de su página de origen, y las referencias entre páginas la citan por ese número. Los artefactos son los doce registros de decisión arquitectónica, presentados completos en [Artefactos de Ingeniería](Artefactos-de-Ingenieria).
+La numeración es global y secuencial: una tabla conserva su número aunque se lea fuera de su página de origen, y las referencias entre páginas la citan por ese número. Los doce registros de decisión arquitectónica forman parte de la secuencia de tablas, de la 58 a la 69, y se presentan completos en [Artefactos de Ingeniería](Artefactos-de-Ingenieria).
 
 ---
 
 ## 1. Cómo usar el índice
 
-- Busque por tipo y número si ya conoce el identificador: `Tabla 42`, `Diagrama 11`, `Artefacto 4`.
+- Busque por tipo y número si ya conoce el identificador: `Tabla 58`, `Diagrama 11`.
 - Recorra por página si busca un tema y no un identificador.
 - Las tablas y los diagramas se citan por número en el texto; el número no cambia al mover contenido dentro de la misma página.
 
@@ -108,30 +108,42 @@ La numeración es global y secuencial: una tabla conserva su número aunque se l
 - [Tabla 55: Objetivos específicos y evidencia en el repositorio](Artefactos-de-Ingenieria#tabla-55-objetivos-específicos-y-evidencia-en-el-repositorio)
 - [Tabla 56: Escenarios de atributos de calidad ASR-01 a ASR-12](Artefactos-de-Ingenieria#tabla-56-escenarios-de-atributos-de-calidad-asr-01-a-asr-12)
 - [Tabla 57: Riesgos técnicos, mitigación y contingencia](Artefactos-de-Ingenieria#tabla-57-riesgos-técnicos-mitigación-y-contingencia)
-- [Tabla 58: Matriz de trazabilidad de requisitos funcionales](Artefactos-de-Ingenieria#tabla-58-matriz-de-trazabilidad-de-requisitos-funcionales)
-- [Tabla 59: Artefactos de ingeniería y su ubicación](Artefactos-de-Ingenieria#tabla-59-artefactos-de-ingeniería-y-su-ubicación)
+- [Tabla 58: ADR-01, arquitectura hexagonal para el núcleo del SDK](Artefactos-de-Ingenieria#tabla-58-adr-01-arquitectura-hexagonal-para-el-núcleo-del-sdk)
+- [Tabla 59: ADR-02, configuración centralizada y fábrica de adaptadores](Artefactos-de-Ingenieria#tabla-59-adr-02-configuración-centralizada-y-fábrica-de-adaptadores)
+- [Tabla 60: ADR-03, normalización de respuestas y estados](Artefactos-de-Ingenieria#tabla-60-adr-03-normalización-de-respuestas-y-estados)
+- [Tabla 61: ADR-04, verificación criptográfica de firmas de webhook](Artefactos-de-Ingenieria#tabla-61-adr-04-verificación-criptográfica-de-firmas-de-webhook)
+- [Tabla 62: ADR-05, reintentos con retroceso exponencial y jitter](Artefactos-de-Ingenieria#tabla-62-adr-05-reintentos-con-retroceso-exponencial-y-jitter)
+- [Tabla 63: ADR-06, motor de escenarios controlados](Artefactos-de-Ingenieria#tabla-63-adr-06-motor-de-escenarios-controlados)
+- [Tabla 64: ADR-07, estrategia por pasarela y límites de extensibilidad](Artefactos-de-Ingenieria#tabla-64-adr-07-estrategia-por-pasarela-y-límites-de-extensibilidad)
+- [Tabla 65: ADR-08, catálogo cerrado de URLs por ambiente](Artefactos-de-Ingenieria#tabla-65-adr-08-catálogo-cerrado-de-urls-por-ambiente)
+- [Tabla 66: ADR-09, módulo de navegador para tokenización de tarjetas](Artefactos-de-Ingenieria#tabla-66-adr-09-módulo-de-navegador-para-tokenización-de-tarjetas)
+- [Tabla 67: ADR-10, comparación de montos por valor](Artefactos-de-Ingenieria#tabla-67-adr-10-comparación-de-montos-por-valor)
+- [Tabla 68: ADR-11, módulos de funciones puras como costura](Artefactos-de-Ingenieria#tabla-68-adr-11-módulos-de-funciones-puras-como-costura)
+- [Tabla 69: ADR-12, dos superficies REST y tres patrones de integración](Artefactos-de-Ingenieria#tabla-69-adr-12-dos-superficies-rest-y-tres-patrones-de-integración)
+- [Tabla 70: Matriz de trazabilidad de requisitos funcionales](Artefactos-de-Ingenieria#tabla-70-matriz-de-trazabilidad-de-requisitos-funcionales)
+- [Tabla 71: Artefactos de ingeniería y su ubicación](Artefactos-de-Ingenieria#tabla-71-artefactos-de-ingeniería-y-su-ubicación)
 
 ### Ambientes, Sandbox y Pruebas
 
-- [Tabla 60: Ambientes de ejecución y su uso](Ambientes-Sandbox-y-Pruebas#tabla-60-ambientes-de-ejecución-y-su-uso)
-- [Tabla 61: Los once tipos de comprobación y su criterio de completitud](Ambientes-Sandbox-y-Pruebas#tabla-61-los-once-tipos-de-comprobación-y-su-criterio-de-completitud)
-- [Tabla 62: Suites, pruebas y cobertura](Ambientes-Sandbox-y-Pruebas#tabla-62-suites-pruebas-y-cobertura)
-- [Tabla 63: Casos de aceptación CP-01 a CP-07](Ambientes-Sandbox-y-Pruebas#tabla-63-casos-de-aceptación-cp-01-a-cp-07)
-- [Tabla 64: Registro de defectos](Ambientes-Sandbox-y-Pruebas#tabla-64-registro-de-defectos)
-- [Tabla 65: Resultados de carga, mediana de tres repeticiones de 30 s](Ambientes-Sandbox-y-Pruebas#tabla-65-resultados-de-carga-mediana-de-tres-repeticiones-de-30-s)
-- [Tabla 66: Umbrales y resultado de las métricas CK](Ambientes-Sandbox-y-Pruebas#tabla-66-umbrales-y-resultado-de-las-métricas-ck)
-- [Tabla 67: Seis variables medidas en los prototipos B y D](Ambientes-Sandbox-y-Pruebas#tabla-67-seis-variables-medidas-en-los-prototipos-b-y-d)
-- [Tabla 68: Rutas de evidencia de la ejecución](Ambientes-Sandbox-y-Pruebas#tabla-68-rutas-de-evidencia-de-la-ejecución)
+- [Tabla 72: Ambientes de ejecución y su uso](Ambientes-Sandbox-y-Pruebas#tabla-72-ambientes-de-ejecución-y-su-uso)
+- [Tabla 73: Los once tipos de comprobación y su criterio de completitud](Ambientes-Sandbox-y-Pruebas#tabla-73-los-once-tipos-de-comprobación-y-su-criterio-de-completitud)
+- [Tabla 74: Suites, pruebas y cobertura](Ambientes-Sandbox-y-Pruebas#tabla-74-suites-pruebas-y-cobertura)
+- [Tabla 75: Casos de aceptación CP-01 a CP-07](Ambientes-Sandbox-y-Pruebas#tabla-75-casos-de-aceptación-cp-01-a-cp-07)
+- [Tabla 76: Registro de defectos](Ambientes-Sandbox-y-Pruebas#tabla-76-registro-de-defectos)
+- [Tabla 77: Resultados de carga, mediana de tres repeticiones de 30 s](Ambientes-Sandbox-y-Pruebas#tabla-77-resultados-de-carga-mediana-de-tres-repeticiones-de-30-s)
+- [Tabla 78: Umbrales y resultado de las métricas CK](Ambientes-Sandbox-y-Pruebas#tabla-78-umbrales-y-resultado-de-las-métricas-ck)
+- [Tabla 79: Seis variables medidas en los prototipos B y D](Ambientes-Sandbox-y-Pruebas#tabla-79-seis-variables-medidas-en-los-prototipos-b-y-d)
+- [Tabla 80: Rutas de evidencia de la ejecución](Ambientes-Sandbox-y-Pruebas#tabla-80-rutas-de-evidencia-de-la-ejecución)
 
 ### Guía de Desarrollo
 
-- [Tabla 69: Tipos de commit](Guia-de-Desarrollo#tabla-69-tipos-de-commit)
-- [Tabla 70: Alcances permitidos](Guia-de-Desarrollo#tabla-70-alcances-permitidos)
-- [Tabla 71: Ramas del repositorio](Guia-de-Desarrollo#tabla-71-ramas-del-repositorio)
-- [Tabla 72: Las cinco condiciones del Definition of Done](Guia-de-Desarrollo#tabla-72-las-cinco-condiciones-del-definition-of-done)
-- [Tabla 73: Comandos de verificación por paquete](Guia-de-Desarrollo#tabla-73-comandos-de-verificación-por-paquete)
-- [Tabla 74: Prototipos y qué demuestra cada uno](Guia-de-Desarrollo#tabla-74-prototipos-y-qué-demuestra-cada-uno)
-- [Tabla 75: Documentos del repositorio y su propósito](Guia-de-Desarrollo#tabla-75-documentos-del-repositorio-y-su-propósito)
+- [Tabla 81: Tipos de commit](Guia-de-Desarrollo#tabla-81-tipos-de-commit)
+- [Tabla 82: Alcances permitidos](Guia-de-Desarrollo#tabla-82-alcances-permitidos)
+- [Tabla 83: Ramas del repositorio](Guia-de-Desarrollo#tabla-83-ramas-del-repositorio)
+- [Tabla 84: Las cinco condiciones del Definition of Done](Guia-de-Desarrollo#tabla-84-las-cinco-condiciones-del-definition-of-done)
+- [Tabla 85: Comandos de verificación por paquete](Guia-de-Desarrollo#tabla-85-comandos-de-verificación-por-paquete)
+- [Tabla 86: Prototipos y qué demuestra cada uno](Guia-de-Desarrollo#tabla-86-prototipos-y-qué-demuestra-cada-uno)
+- [Tabla 87: Documentos del repositorio y su propósito](Guia-de-Desarrollo#tabla-87-documentos-del-repositorio-y-su-propósito)
 
 ---
 
@@ -184,28 +196,10 @@ La numeración es global y secuencial: una tabla conserva su número aunque se l
 
 ---
 
-## 4. Artefactos
+## 4. Resumen
 
-- [Artefacto 1: ADR-01, arquitectura hexagonal para el núcleo del SDK](Artefactos-de-Ingenieria#artefacto-1-adr-01-arquitectura-hexagonal-para-el-núcleo-del-sdk)
-- [Artefacto 2: ADR-02, configuración centralizada y fábrica de adaptadores](Artefactos-de-Ingenieria#artefacto-2-adr-02-configuración-centralizada-y-fábrica-de-adaptadores)
-- [Artefacto 3: ADR-03, normalización de respuestas y estados](Artefactos-de-Ingenieria#artefacto-3-adr-03-normalización-de-respuestas-y-estados)
-- [Artefacto 4: ADR-04, verificación criptográfica de firmas de webhook](Artefactos-de-Ingenieria#artefacto-4-adr-04-verificación-criptográfica-de-firmas-de-webhook)
-- [Artefacto 5: ADR-05, reintentos con retroceso exponencial y jitter](Artefactos-de-Ingenieria#artefacto-5-adr-05-reintentos-con-retroceso-exponencial-y-jitter)
-- [Artefacto 6: ADR-06, motor de escenarios controlados](Artefactos-de-Ingenieria#artefacto-6-adr-06-motor-de-escenarios-controlados)
-- [Artefacto 7: ADR-07, estrategia por pasarela y límites de extensibilidad](Artefactos-de-Ingenieria#artefacto-7-adr-07-estrategia-por-pasarela-y-límites-de-extensibilidad)
-- [Artefacto 8: ADR-08, catálogo cerrado de URLs por ambiente](Artefactos-de-Ingenieria#artefacto-8-adr-08-catálogo-cerrado-de-urls-por-ambiente)
-- [Artefacto 9: ADR-09, módulo de navegador para tokenización de tarjetas](Artefactos-de-Ingenieria#artefacto-9-adr-09-módulo-de-navegador-para-tokenización-de-tarjetas)
-- [Artefacto 10: ADR-10, comparación de montos por valor](Artefactos-de-Ingenieria#artefacto-10-adr-10-comparación-de-montos-por-valor)
-- [Artefacto 11: ADR-11, módulos de funciones puras como costura](Artefactos-de-Ingenieria#artefacto-11-adr-11-módulos-de-funciones-puras-como-costura)
-- [Artefacto 12: ADR-12, dos superficies REST y tres patrones de integración](Artefactos-de-Ingenieria#artefacto-12-adr-12-dos-superficies-rest-y-tres-patrones-de-integración)
-
----
-
-## 5. Resumen
-
-- **Tablas:** 75, numeradas de la 1 a la 75.
+- **Tablas:** 87, numeradas de la 1 a la 87.
 - **Diagramas:** 15, numerados del 1 al 15.
-- **Artefactos:** 12, numerados del 1 al 12.
 - **Páginas con elementos numerados:** 14 de las 14 páginas de contenido, además de este índice.
 
 Todos los diagramas están escritos en Mermaid y se renderizan en GitHub. Las tablas usan Markdown estándar y no dependen de extensiones.

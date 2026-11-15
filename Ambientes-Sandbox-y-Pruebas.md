@@ -6,7 +6,7 @@ Esta página explica dónde corre cada prueba, qué se puede concluir de su resu
 
 ## 1. Los ambientes
 
-### Tabla 60: Ambientes de ejecución y su uso
+### Tabla 72: Ambientes de ejecución y su uso
 
 | Ambiente | Qué incluye | Uso en el plan |
 |---|---|---|
@@ -26,7 +26,7 @@ Esta página explica dónde corre cada prueba, qué se puede concluir de su resu
 
 ## 2. Tipos de prueba
 
-### Tabla 61: Los once tipos de comprobación y su criterio de completitud
+### Tabla 73: Los once tipos de comprobación y su criterio de completitud
 
 | Tipo | Herramienta | Ambiente | Criterio |
 |---|---|---|---|
@@ -50,7 +50,7 @@ Esta página explica dónde corre cada prueba, qué se puede concluir de su resu
 
 La ejecución de referencia es del **11 de noviembre de 2026**, con el SDK 0.7.0-rc.2, la API de Simulación 0.1.0 y Node.js 22.23.4 en la máquina de la corrida.
 
-### Tabla 62: Suites, pruebas y cobertura
+### Tabla 74: Suites, pruebas y cobertura
 
 | Suite | Resultado | Cobertura y métricas |
 |---|---|---|
@@ -71,7 +71,7 @@ La ejecución de referencia es del **11 de noviembre de 2026**, con el SDK 0.7.0
 
 ## 4. Casos de aceptación
 
-### Tabla 63: Casos de aceptación CP-01 a CP-07
+### Tabla 75: Casos de aceptación CP-01 a CP-07
 
 | Caso | Qué demuestra | Ambiente | Resultado |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Los siete quedaron aprobados, ninguno bloqueado ni omitido. Los casos se ejecuta
 
 ### 4.1. Los dos defectos
 
-### Tabla 64: Registro de defectos
+### Tabla 76: Registro de defectos
 
 | ID | Caso | Severidad | Descripción | Componente | Estado |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ La carga mide cómo responde la API bajo concurrencia y comprueba que no falla. 
 
 **Perfil.** Por escenario hay 5 s de calentamiento descartados y 30 s de medición, con 10 y 50 conexiones, sin pipelining, y tres repeticiones por combinación: 30 corridas, unos 18 minutos.
 
-### Tabla 65: Resultados de carga, mediana de tres repeticiones de 30 s
+### Tabla 77: Resultados de carga, mediana de tres repeticiones de 30 s
 
 | Escenario | Conexiones | Peticiones/s | p50 (ms) | p95 (ms) | p99 (ms, mín.–máx.) |
 |---|---|---|---|---|---|
@@ -129,7 +129,7 @@ Las 30 corridas terminaron con 0 errores, 0 respuestas que no fueran 2xx y el co
 
 Las cuatro métricas de Chidamber y Kemerer se calculan en cada revisión y son la variable 3 del experimento. `npm run metrics` sale con código 1 si una clase viola un umbral sin excepción documentada, y desde el issue #153 corre en CI.
 
-### Tabla 66: Umbrales y resultado de las métricas CK
+### Tabla 78: Umbrales y resultado de las métricas CK
 
 | Métrica | Qué mide | Umbral | Resultado |
 |---|---|---|---|
@@ -148,7 +148,7 @@ Las cuatro métricas de Chidamber y Kemerer se calculan en cada revisión y son 
 
 El experimento compara el prototipo B, que usa el SDK, con el prototipo D, que integra las cuatro pasarelas a mano. Se midieron sobre el commit `eabba18`.
 
-### Tabla 67: Seis variables medidas en los prototipos B y D
+### Tabla 79: Seis variables medidas en los prototipos B y D
 
 | Variable | Prototipo D (control) | Prototipo B (tratamiento) | Efecto |
 |---|---|---|---|
@@ -165,7 +165,7 @@ El experimento compara el prototipo B, que usa el SDK, con el prototipo D, que i
 
 ## 8. Dónde está la evidencia
 
-### Tabla 68: Rutas de evidencia de la ejecución
+### Tabla 80: Rutas de evidencia de la ejecución
 
 | Carpeta | Qué contiene |
 |---|---|

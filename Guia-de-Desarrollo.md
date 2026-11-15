@@ -22,7 +22,7 @@ El proyecto sigue [Conventional Commits](https://www.conventionalcommits.org/). 
 - **body**: explica por qué se hizo el cambio; se recomienda ajustar las líneas a unos 100 caracteres y dejar una línea en blanco antes del cuerpo.
 - **footer**: referencias a issues, cambios que rompen compatibilidad (`BREAKING CHANGE: ...`) o identificadores de ADR y ASR.
 
-### Tabla 69: Tipos de commit
+### Tabla 81: Tipos de commit
 
 | Tipo | Para qué |
 |---|---|
@@ -37,7 +37,7 @@ El proyecto sigue [Conventional Commits](https://www.conventionalcommits.org/). 
 | `ci` | Pipelines de integración o automatización |
 | `chore` | Mantenimiento que no encaja en otro tipo |
 
-### Tabla 70: Alcances permitidos
+### Tabla 82: Alcances permitidos
 
 | Scope | Ruta |
 |---|---|
@@ -69,7 +69,7 @@ chore(repo): add commit message guidelines
 
 ## 2. Política de ramas
 
-### Tabla 71: Ramas del repositorio
+### Tabla 83: Ramas del repositorio
 
 | Rama | Papel | Reglas |
 |---|---|---|
@@ -110,7 +110,7 @@ Una rama de trabajo vive el tiempo mínimo necesario. Cuando el PR se mergea a `
 
 ## 4. Definition of Done
 
-### Tabla 72: Las cinco condiciones del Definition of Done
+### Tabla 84: Las cinco condiciones del Definition of Done
 
 | Condición | Qué exige |
 |---|---|
@@ -126,7 +126,7 @@ Una rama de trabajo vive el tiempo mínimo necesario. Cuando el PR se mergea a `
 
 ## 5. Verificación antes del pull request
 
-### Tabla 73: Comandos de verificación por paquete
+### Tabla 85: Comandos de verificación por paquete
 
 | Paquete | Comandos | Qué comprueba |
 |---|---|---|
@@ -150,7 +150,7 @@ Una rama de trabajo vive el tiempo mínimo necesario. Cuando el PR se mergea a `
 
 Los cuatro prototipos son proyectos independientes dentro de `prototypes/`. B y D son el par de medición del experimento; A y C demuestran alcances adicionales y no participan de la comparación formal con métricas CK.
 
-### Tabla 74: Prototipos y qué demuestra cada uno
+### Tabla 86: Prototipos y qué demuestra cada uno
 
 | Prototipo | Carpeta | Caso | Patrón | Papel |
 |---|---|---|---|---|
@@ -169,7 +169,7 @@ Los cuatro prototipos son proyectos independientes dentro de `prototypes/`. B y 
 
 ## 7. Mapa de la documentación del repositorio
 
-### Tabla 75: Documentos del repositorio y su propósito
+### Tabla 87: Documentos del repositorio y su propósito
 
 | Documento | Propósito |
 |---|---|
